@@ -5,7 +5,14 @@
 
 ProteinViewer is a pure Java web application that accepts a PDB identifier, fetches real metadata from the RCSB PDB REST API, and renders a polished scientific dashboard for structural biology exploration. It includes a metadata API proxy built with `com.sun.net.httpserver` and an interactive NGL-powered 3D visualization panel in vanilla HTML/CSS/JS. The project is dependency-free, production-oriented, and deployable to Railway using plain `javac` compilation.
 
-[Live Demo](YOUR_RAILWAY_URL)
+[Live Demo](https://proteinviewer-production.up.railway.app)
+
+## Quick Verification (For Reviewer)
+
+1. Open the app directly: [https://proteinviewer-production.up.railway.app](https://proteinviewer-production.up.railway.app)
+2. Health endpoint check: [https://proteinviewer-production.up.railway.app/health](https://proteinviewer-production.up.railway.app/health) -> expected response: `OK`
+3. Try sample PDB IDs in the UI search box: `1HHO`, `6VXX`, `1TIM`, `1CRN`
+4. Confirm both metadata panel and 3D structure load successfully
 
 ## Project Structure
 
