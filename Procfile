@@ -1,1 +1,1 @@
-web: java -cp out com.proteinviewer.Main
+web: sh start.sh
